@@ -1,0 +1,4 @@
+transport,overhead_kb,latency_ms,failure_rate
+stdio,0.4,8,0.01
+http,1.8,35,0.02
+sse,2.4,50,0.03
